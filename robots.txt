@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yunsong923-wq.github.io/pitex/sitemap.xml
